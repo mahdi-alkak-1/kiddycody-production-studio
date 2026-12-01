@@ -1,0 +1,4 @@
+[studio]
+data_dir = ".data"
+currency = "USD"
+paid_operations = false
