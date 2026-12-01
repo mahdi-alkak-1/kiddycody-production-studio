@@ -40,5 +40,7 @@ Generated JSON artifacts intentionally do not pretend to be playable media.
 
 The preserved `scripts/verify_environment.py` is the Phase 0 local FFmpeg/Git smoke
 test. It produces a synthetic clip, not AI production media. It expects tools on
-PATH, Python 3.13 and no Git remotes. It will need deliberate revision once a remote
-is authorized; do not weaken its assertions silently.
+PATH, Python 3.13 and no Git remotes. Phase 1.1 has now configured `origin`, so this
+historical smoke script is not an applicable post-publication check unchanged.
+Use `scripts/run_tests.py` for current foundation verification. Any future revision
+of the Phase 0 script must explicitly account for the authorized remote.

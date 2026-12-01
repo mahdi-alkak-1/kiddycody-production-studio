@@ -1,8 +1,8 @@
 # Current project status
 
-Updated: 2026-12-01. **Phase 1 implementation and verification complete. Stop here.**
-Phase 2 has not started. Local foundation commit is blocked by missing Git author
-identity; all source and documentation are preserved for review.
+Updated: 2026-12-01. **Phase 1 and Phase 1.1 complete. Stop here.**
+Phase 2 has not started. The verified foundation is committed and pushed to the
+private repository under `mahdi-alkak-1`; the Git identity blocker is resolved.
 
 ## Implemented
 
@@ -16,7 +16,8 @@ See `PHASE_1_REPORT.md` for the full inventory and evidence.
 ## Verification and local artifacts
 
 - Python 3.13.17: **87 tests passed**, no failures or skips.
-- Latest suite evidence: `.verification/tests-89f8093cbc41/` (output and JUnit XML).
+- Latest suite evidence: `.verification/tests-65952125c193/` (87 passed in 5.02 seconds;
+  output and JUnit XML), rerun for Phase 1.1 before publication.
 - Dependency lock installed; `pip check` passed. Package editable installation passed.
 - Full CLI mock project: `0a124dca-34a7-48fb-820c-cfdbf184e5e2`, name
   `Phase 1 acceptance`, status `succeeded`.
@@ -31,12 +32,17 @@ See `PHASE_1_REPORT.md` for the full inventory and evidence.
 
 ## Limits and blockers
 
-- Git: unborn `main`, no remotes, no commits. `git var GIT_AUTHOR_IDENT` fails:
-  no configured author name/email. No identity settings were changed. Source and
-  docs are staged/reviewed; no commit hash exists.
+- Git: `main` tracks `origin/main` at
+  `https://github.com/mahdi-alkak-1/kiddycody-production-studio.git`.
+  Foundation commit: `3ef991b3a6e2d6ae74ed7e1b869183b1abc51280`.
+  Private visibility, owner and default branch `main` were verified with GitHub.
+  The documentation follow-up commit includes `PHASE_1_1_REPORT.md`; use
+  `git log -1 --format=%H -- PHASE_1_1_REPORT.md` for its exact hash.
+- Repository-local identity uses the verified account's public name and ID-based
+  GitHub noreply address. Global Git settings were not changed. No Git blockers remain.
 - GitHub CLI authenticated as `mahdi-alkak-1`. The connected GitHub app previously
   reported a different account; use verified CLI identity for future authorized work.
-  No remote repository was created and no code was pushed.
+  Phase 1.1 explicitly authorized creation and pushing to the verified private target.
 - Windows Application Control blocks the generated `kiddycody.exe` launcher.
   Use `.venv\Scripts\python.exe -m kiddycody`; all documented commands work that way.
   Security controls are unchanged. Existing terminal PATH may need refreshing.
@@ -48,7 +54,8 @@ See `PHASE_1_REPORT.md` for the full inventory and evidence.
 
 ## Next session
 
-Read `AGENTS.md`, this file, `PHASE_1_REPORT.md` and architecture/ADRs; inspect Git
-status and implementation. Obtain user-provided author identity before committing;
-do not infer an email from account names. Do not create/push a remote or start Phase 2
-without its own instruction. Proposed next work is in `docs/ROADMAP.md`.
+Read `AGENTS.md`, this file, both phase reports and architecture/ADRs; inspect Git
+status and implementation. Keep `main` stable; create a feature branch for an
+authorized subsequent phase, run tests before pushing and open a pull request.
+Obtain human approval before major merges. Do not start Phase 2 without a new
+instruction. Proposed next work is in `docs/ROADMAP.md`.

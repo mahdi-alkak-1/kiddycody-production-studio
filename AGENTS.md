@@ -78,15 +78,19 @@ Retry only within policy, and account for each attempt. Mock costs are simulated
 
 ## Git and GitHub
 
-Intended future private repository: `mahdi-alkak-1/kiddycody-production-studio`.
+Private repository: `https://github.com/mahdi-alkak-1/kiddycody-production-studio`.
+`origin` uses that repository's HTTPS URL; `main` tracks `origin/main`.
 Verify CLI identity using `gh api user --jq .login`; never print tokens. The connected
 GitHub app can use a different account; do not assume they match.
 Keep `main` stable. Use feature branches for subsequent phases, meaningful commits,
-pull requests and automated tests before merging. Major merges require human approval.
+automated tests before pushing, and pull requests for review. Run automated tests
+before merging too. Major merges require human approval.
 Inspect staged names and full diff, check ignores and secrets, then commit only when
 tests pass and an existing Git identity is available. Never invent an identity or
-change global identity settings. Remote creation, publishing and pushing require
-explicit authorization. The eventual repository must be private.
+change global identity settings. The Phase 1.1 repository-local identity is derived
+from the verified account name and its ID-based GitHub noreply email. Remote creation,
+publishing and pushing require authorization for the current task. Never change the
+repository to public or force-push as part of routine work.
 
 ## Phase boundaries and completion
 
@@ -94,6 +98,8 @@ Phase 1 is the repository foundation: models, SQLite, workspaces, mocks, budget
 protection, CLI, knowledge and documentation. No live AI, real production jobs,
 automated editing beyond interfaces, dashboard, embeddings, training or complex
 multi-agent orchestration. Do not begin Phase 2 without a new instruction.
+Phase 1.1 initialized the private repository and published the verified foundation;
+it did not authorize Phase 2 or live production work.
 At completion, report what changed, tests and mock results, security/cost checks,
 limitations and Git/commit state. Confirm no personal-file deletion, paid requests
 or unauthorized push. Stop at the assigned phase boundary.

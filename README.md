@@ -49,6 +49,9 @@ separate local environments. SQLite is `.data/studio.sqlite3` and workspaces are
 - [Development](docs/DEVELOPMENT.md) and [testing](docs/TESTING.md).
 - [Provider guidelines](docs/PROVIDERS.md) and [security/cost controls](docs/SECURITY_AND_COSTS.md).
 - [Roadmap](docs/ROADMAP.md), [Phase 0 report](SETUP_REPORT.md), [Phase 1 report](PHASE_1_REPORT.md).
+- [Phase 1.1 report](PHASE_1_1_REPORT.md): private GitHub initialization and verification.
 
-The intended future GitHub repository is private:
-`mahdi-alkak-1/kiddycody-production-studio`. No remote creation or push is part of Phase 1.
+The private GitHub repository is
+[mahdi-alkak-1/kiddycody-production-studio](https://github.com/mahdi-alkak-1/kiddycody-production-studio).
+Phase 1.1 published the foundation on `main`. Subsequent work uses feature branches,
+passing tests before pushes, pull requests and human approval for major merges.

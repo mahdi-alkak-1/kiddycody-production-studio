@@ -3,6 +3,10 @@
 Date: December 1, 2026 (Asia/Beirut).
 Project: `C:\Main folder\kiddycody-production-studio`.
 
+Historical snapshot: this report records the Phase 1 stopping point. The missing
+Git identity and unpublished repository state below were resolved in Phase 1.1;
+see [PHASE_1_1_REPORT.md](PHASE_1_1_REPORT.md) for current publication status.
+
 ## 1. Executive summary
 
 Phase 1 implementation is complete and verified with **87 passing automated tests**

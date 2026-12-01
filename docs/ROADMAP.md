@@ -5,12 +5,14 @@
 - Phase 0: local development prerequisites, isolated Python environment and Git init.
 - Phase 1: validated production records, modular services, SQLite migration,
   workspaces, offline mocks, cost policy, CLI, production knowledge and automated tests.
+- Phase 1.1: verified account-derived local Git identity, initial commit, private
+  GitHub repository, `main` push and publication verification.
 
 ## Suggested Phase 2 scope (requires a new assignment)
 
 First strengthen resumable local production state, crash recovery and reconciliation,
-review transitions, richer creative planning and editing plans. Resolve the Git author
-identity with user-provided values; prepare a private remote/CI only when authorized.
+review transitions, richer creative planning and editing plans. Add CI when its
+scope is authorized; the private remote and repository-local identity are ready.
 Agree on measurable creative quality and workflow acceptance criteria before adding
 providers. Extend the current foundation rather than replacing it.
 

@@ -55,12 +55,16 @@ and its services; presentation belongs in the CLI or a future frontend. Add ADRs
 when changing persistence, provider policy or production data contracts.
 
 Subsequent phases use feature branches from stable `main`, meaningful commits,
-pull requests, passing automated tests and human approval for major merges.
-Remote repository creation/pushing is not authorized in Phase 1. When later
-authorized, verify `gh api user --jq .login` is `mahdi-alkak-1` and create only a
-private repository at the documented owner/name. Never print `gh auth token`.
+automated tests before pushing, pull requests for review and human approval for
+major merges. Phase 1.1 created the private repository
+`mahdi-alkak-1/kiddycody-production-studio`; `main` tracks `origin/main`.
+For authorized remote work, verify `gh api user --jq .login` is `mahdi-alkak-1`
+and verify the expected origin and private visibility. Stop on identity/remote
+conflicts. Never create under a different owner, force-push or print `gh auth token`.
 
 Before any local commit, inspect `git status`, `git diff --cached --stat` and the
 complete staged diff; verify exclusions and check for credentials. Commit only with
-an already available author identity. Do not change global Git identity or invent
-an email address. If absent, preserve implementation and record the blocker.
+the verified repository-local author identity. Phase 1.1 configured the account's
+public name and GitHub noreply address from its authenticated ID/login. Do not
+change global identity settings or substitute a personal email. If identity no
+longer matches the authorized account, stop and resolve the conflict.
